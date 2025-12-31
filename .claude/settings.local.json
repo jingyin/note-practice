@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest init -d)",
+      "Bash(npx shadcn@latest add:*)",
+      "Bash(npm run build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd note practice app with solfege/letter mapping quiz\n\n- Mixed practice mode randomly alternating between solfege→letter and letter→solfege\n- Keyboard shortcuts (1-4) for quick answers\n- Score tracking with accuracy, streak, and best streak\n- Smart deduplication: no repeat questions within 7, no repeat notes within 3\n- Built with shadcn/ui components (Button, Card, Badge)\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ]
+  }
+}
